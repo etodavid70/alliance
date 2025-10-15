@@ -11,9 +11,7 @@ import '../../widgets/apptexts/apptext.dart';
 import '../../widgets/buttons/buttons.dart';
 import '../createaccountform/createacountform.dart';
 import '../login/login.dart';
-// import "package:whitecrossmobileapp/resources/colours/colors.dart";
-// import "package:whitecrossmobileapp/resources/images/images.dart";
-// import "package:whitecrossmobileapp/splash_screens/splash_main.dart";
+
 
 class CreateOrLogin extends StatefulWidget {
   const CreateOrLogin({super.key});

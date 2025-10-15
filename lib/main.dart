@@ -1,25 +1,17 @@
 import 'dart:io';
 
-import 'package:brillosports/routes/routes.dart';
+import 'package:alliance/routes/routes.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-// import 'package:get/get_navigation/src/root/get_material_app.dart';
 import "package:get/get.dart";
 
 import 'colors/colors.dart';
-// import 'package:backupcash/core/camera/camera_services.dart';
 
-
-// import 'package:whitecrossmobileapp/lib/core/camera/camera_services.dart';
 
 
 void main() async{
   WidgetsFlutterBinding.ensureInitialized();
 
-  // final cameraService = CameraService();
-  // await cameraService.initialize();  
-
-  
   if (Platform.isAndroid || Platform.isIOS) {
     runApp(const MyApp());
   } else {
@@ -35,9 +27,8 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
    return GetMaterialApp(
     theme: ThemeData(
-        scaffoldBackgroundColor: AppColors.scaffoldColor, // Set scaffold background color here
-        // primarySwatch: Colors.blue,
-        // visualDensity: VisualDensity.adaptivePlatformDensity
+        scaffoldBackgroundColor: AppColors.scaffoldColor, 
+     
         ),
       transitionDuration: const Duration(
         milliseconds: 2000

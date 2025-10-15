@@ -4,8 +4,6 @@ import "package:flutter/services.dart";
 import "package:get/get.dart";
 
 import '../../colors/colors.dart';
-// import "package:whitecrossmobileapp/resources/colours/colors.dart";
-// import "package:whitecrossmobileapp/resources/reusable_widgets/texts.dart/reusable_text.dart";
 
 class DefaultTextField extends StatelessWidget {
   final String labelText;

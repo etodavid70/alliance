@@ -1,40 +1,21 @@
 
 
-
-// import 'package:flutter/material.dart';
-
-// class Profile extends StatefulWidget {
-//   const Profile({super.key});
-
-//   @override
-//   State<Profile> createState() => _ProfileState();
-// }
-
-// class _ProfileState extends State<Profile> {
-//   @override
-//   Widget build(BuildContext context) {
-//     return const Center(
-//       child: Text('this is the Profile page'),
-//     );
-//   }
-// }
-
-import 'package:brillosports/colors/colors.dart';
-import 'package:brillosports/core/screen_utils.dart';
-import 'package:brillosports/widgets/apptexts/apptext.dart';
+import 'package:alliance/colors/colors.dart';
+import 'package:alliance/core/screen_utils.dart';
+import 'package:alliance/widgets/apptexts/apptext.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 
 import 'package:flutter_svg/flutter_svg.dart';
 
-class Profile extends StatefulWidget {
-  const Profile({super.key});
+class TransactionHistory extends StatefulWidget {
+  const TransactionHistory({super.key});
 
   @override
-  State<Profile> createState() => _ProfileState();
+  State<TransactionHistory> createState() => _TransactionHistoryState();
 }
 
-class _ProfileState extends State<Profile> {
+class _TransactionHistoryState extends State<TransactionHistory> {
   bool _showbalance = true;
   @override
   Widget build(BuildContext context) {

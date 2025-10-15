@@ -1,9 +1,8 @@
-import 'package:brillosports/colors/colors.dart';
-import 'package:brillosports/widgets/apptexts/apptext.dart';
+import 'package:alliance/colors/colors.dart';
+import 'package:alliance/widgets/apptexts/apptext.dart';
 import 'package:flutter/material.dart';
-
 import 'package:flutter_spinkit/flutter_spinkit.dart';
-// import 'package:dropdown_search/dropdown_search.dart';
+
 
 
 class DropDown extends StatefulWidget {

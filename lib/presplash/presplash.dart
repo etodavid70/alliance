@@ -1,9 +1,9 @@
-import 'dart:async'; // Add this import for Future.delayed
-import 'package:brillosports/auth/firstpage/createorlogin.dart';
+import 'dart:async'; 
+import 'package:alliance/auth/firstpage/createorlogin.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:get/get.dart';
-// import 'package:wayabidding/dashboard/dashboard.dart'; // Assuming you're using GetX for navigation
+
 
 class PreSplashScreen extends StatefulWidget {
   @override

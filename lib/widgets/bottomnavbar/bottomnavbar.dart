@@ -1,11 +1,8 @@
 
-import 'package:brillosports/colors/colors.dart';
-import 'package:brillosports/widgets/bottomnavbar/controller.dart';
+import 'package:alliance/colors/colors.dart';
+import 'package:alliance/widgets/bottomnavbar/controller.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
-// import 'package:backupcash/app_resources/colors/colors.dart';
-// import 'package:backupcash/app_resources/reusable_widgets/navbar/controller.dart';
-// import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:get/get_core/src/get_main.dart';
 

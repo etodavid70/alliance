@@ -1,8 +1,8 @@
 
 
-import 'package:brillosports/dashboard/pageview.dart';
-import 'package:brillosports/widgets/bottomnavbar/bottomnavbar.dart';
-import 'package:brillosports/widgets/bottomnavbar/controller.dart';
+import 'package:alliance/dashboard/pageview.dart';
+import 'package:alliance/widgets/bottomnavbar/bottomnavbar.dart';
+import 'package:alliance/widgets/bottomnavbar/controller.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:get/get_core/src/get_main.dart';

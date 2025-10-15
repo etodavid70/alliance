@@ -1,8 +1,8 @@
 import "dart:convert";
 
 
-import 'package:brillosports/auth/createaccountform/createacountform.dart';
-import 'package:brillosports/dashboard/dashboard.dart';
+import 'package:alliance/auth/createaccountform/createacountform.dart';
+import 'package:alliance/dashboard/dashboard.dart';
 import "package:flutter/material.dart";
 import "package:flutter/widgets.dart";
 import "package:flutter_svg/flutter_svg.dart";

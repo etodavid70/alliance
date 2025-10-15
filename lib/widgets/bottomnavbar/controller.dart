@@ -1,13 +1,10 @@
 import 'package:flutter/cupertino.dart';
 import 'package:get/get.dart';
-// import 'package:whitecrossmobileapp/dashboard/dashboardpageview/page_view.dart';
 import 'package:flutter/animation.dart';
 
 
 class BottomNavController extends GetxController {
-  // final ApiService apiCaller =Get.put(ApiService());
-
-  // final ProfileController _profileController=Get.put(ProfileController());
+ 
   
   var currentIndex = 0.obs;
   final PageController pageviewController = PageController();
